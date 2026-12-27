@@ -1,6 +1,6 @@
 
-let BIN_NAME    = "kexp_2026_05_25.bin";
-let ELFLDR_NAME = "elfldr-ps5-1360.elf";
+let BIN_NAME    = "kexp.bin";
+let ELFLDR_NAME = "elfldr-ps5-1442.elf";
 
 let elfldr_addr = 0n;
 let elfldr_size = 0n;
